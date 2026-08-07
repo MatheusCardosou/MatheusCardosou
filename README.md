@@ -25,7 +25,7 @@ Atualmente estudando
 - TypeScript
 - HTML
 - CSS
-🔗 https://eaguinchos.vercel.app
+- 🔗 https://eaguinchos.vercel.app
 
 🖨 Sistema Impressora Elgin
  Techs
