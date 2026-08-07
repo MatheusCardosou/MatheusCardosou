@@ -11,7 +11,7 @@ Atualmente estudando
 </p>
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=angular,git,github,vscode,figma" />
+<img src="https://skillicons.dev/icons?i=angular,github,vscode,figma" />
 </p>
 
 
