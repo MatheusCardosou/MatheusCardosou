@@ -1,12 +1,11 @@
 Olá 👋
 Sou Matheus Cardoso.
 
+Estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedor Front-End em formação.
+Tenho interesse em criar interfaces modernas, responsivas e intuitivas, transformando ideias em soluções web. 
+
 🎓 Cursando  Análise e Desenvolvimento de Sistemas
 💻 Desenvolvedor Front-End
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts" />
-</p>
 
 Atualmente estudando
 
@@ -22,8 +21,21 @@ Atualmente estudando
 ⚒️Projetos
 
 🚛 Guinchos
+  Techs
+-TypeScript
+-HTML
+-CSS
+🔗 https://eaguinchos.vercel.app
+
 🖨 Sistema Impressora Elgin
+ Techs
+- JavaScript
+  
 🎮 Quiz com JavaScript
+ Techs
+- JavaScript
+- HTML
+- CSS
 
 📲Contato
 
