@@ -4,6 +4,10 @@ Sou Matheus Cardoso.
 🎓 Cursando  Análise e Desenvolvimento de Sistemas
 💻 Desenvolvedor Front-End
 
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts" />
+</p>
+
 Atualmente estudando
 
 <p align="left">
