@@ -21,7 +21,7 @@ Atualmente estudando
 ⚒️Projetos
 
 🚛 Guinchos
-    Tecnologias
+    Techs
 - TypeScript
 - HTML
 - CSS
