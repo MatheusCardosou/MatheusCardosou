@@ -22,9 +22,9 @@ Atualmente estudando
 
 🚛 Guinchos
   Techs
--TypeScript
--HTML
--CSS
+- TypeScript
+- HTML
+- CSS
 🔗 https://eaguinchos.vercel.app
 
 🖨 Sistema Impressora Elgin
