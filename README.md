@@ -6,7 +6,9 @@ Sou Matheus Cardoso.
 
 Atualmente estudando
 - HTML
-- CSS
+- <p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,git,github,vscode,figma" />
+</p>
 - JavaScript
 - TypeScript
 - Angular
