@@ -5,14 +5,15 @@ Sou Matheus Cardoso.
 💻 Desenvolvedor Front-End
 
 Atualmente estudando
-- HTML
-- <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,git,github,vscode,figma" />
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts" />
 </p>
-- JavaScript
-- TypeScript
-- Angular
-- UX/UI
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=angular,git,github,vscode,figma" />
+</p>
+
 
 ⚒️Projetos
 
